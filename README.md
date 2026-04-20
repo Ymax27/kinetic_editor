@@ -1,4 +1,4 @@
-# 🍹 Gestion de Débit de Boisson
+# 🚀 Kinetic Editor
 
 Application de gestion de stock et de ventes pour débits de boisson, développée en Python avec interface graphique Tkinter.
 
