@@ -1,0 +1,64 @@
+@import "tailwindcss";
+@import url('https://rsms.me/inter/inter.css');
+
+body {
+  font-family: inter;
+}
+.steve {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border-color: crimson;
+  border-width: 20px;
+}
+
+/* CSS */
+.cercle-progressif {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Création du cercle avec dégradé conique */
+.cercle-progressif::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(
+    #9510e7 0deg,
+    #5696fd calc(var(--pourcentage) * 3.6deg),
+    #1e1e1e calc(var(--pourcentage) * 3.6deg),
+    #1e1e1e 360deg
+  );
+  mask: radial-gradient(transparent 65%, black 66%);
+  -webkit-mask: radial-gradient(transparent 65%, black 66%);
+}
+
+/* Texte au centre */
+.cercle-progressif span.percent {
+  position: relative;
+  font-size: 2rem;
+  font-weight: bold;
+  z-index: 1;
+}
+
+span.cling {
+  display: inline-block;
+  border-radius: 100px;
+  height: 5px;
+  width: 5px;
+  margin-right: 10px;
+  background: rgb(1, 86, 89);
+  animation: animate 2s linear infinite;
+}
+@keyframes animate {
+  50% {
+    transform: scale(1);
+    opacity: 0;
+  }
+}
